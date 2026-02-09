@@ -3,6 +3,7 @@
 # Admin
 Admin module can be accessed only by the privileged group of admin personnel and enables default configurations and seed data to be setup when the MOSIP platform gets initialized.
 
+
 ## Configuration files
 admin module uses the following configuration files:
 ```
